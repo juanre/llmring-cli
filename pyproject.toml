@@ -1,0 +1,24 @@
+[project]
+name = "llmring-cli"
+version = "0.1.0"
+description = "Command-line interface for LLMRing API - manage LLM models and usage tracking"
+readme = "README.md"
+authors = [
+    { name = "Juan Reyero", email = "juan@juanreyero.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.2.1",
+    "httpx>=0.28.1",
+    "platformdirs>=4.3.8",
+    "python-dotenv>=1.1.1",
+    "rich>=14.1.0",
+    "tabulate>=0.9.0",
+]
+
+[project.scripts]
+llmring-cli = "llmring_cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
